@@ -33,28 +33,8 @@
 - Node.js 18+
 - npm или yarn
 - Supabase проект
-- Docker (за стартиране с Docker)
 
 ## 🛠️ Инсталация и стартиране
-
-### Стартиране с Docker (препоръчително)
-
-1.  **Инсталирайте Docker:** Ако нямате инсталиран Docker, можете да го изтеглите от [официалния уебсайт](https://www.docker.com/products/docker-desktop).
-2.  **Настройте Supabase:** Създайте нов проект в [Supabase](https://supabase.com) и вземете URL и anon key.
-3.  **Създайте `.env` файл:** Копирайте съдържанието на `.env.example` и го поставете в нов файл с име `.env`. Заменете временните стойности за `VITE_SUPABASE_URL` и `VITE_SUPABASE_ANON_KEY` с вашите реални Supabase URL и anon key.
-4.  **Стартирайте проекта:**
-
-    ```bash
-    bash start.sh
-    ```
-
-    Проектът ще бъде достъпен на `http://localhost:3000`.
-
-5.  **Спиране на проекта:**
-
-    ```bash
-    bash stop.sh
-    ```
 
 ### Локална инсталация
 
