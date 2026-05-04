@@ -205,17 +205,6 @@ npm run seed
 - Ролево базирани права
 - Activity logging
 
-## 🗄️ База данни
-
-### Полезни команди
-
-```bash
-npm run dev             # Development server
-npm run build          # Production build
-npm run lint           # ESLint проверка
-npm run seed           # Създаване на тестови потребители
-```
-
 ## 🐛 Troubleshooting
 
 ### Проблеми с Supabase
