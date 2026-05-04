@@ -207,55 +207,6 @@ npm run seed
 
 ## 🗄️ База данни
 
-### Основни таблици
-
-- **profiles** - Потребителски профили
-- **ai_tools** - AI инструменти
-- **categories** - Категории
-- **tool_ratings** - Рейтинги
-- **tool_comments** - Коментари
-- **tool_roles** - Роли за инструменти
-- **activity_logs** - Лог на активността
-
-### Сигурност
-
-- RLS политики за всички таблици
-- Потребителите виждат само разрешените данни
-- Owners имат пълен достъп
-
-## 🚀 Deployment
-
-Проектът може да бъде deployed на:
-
-- **Vercel** - Препоръчително за React приложения
-- **Netlify** - Алтернатива за статични сайтове
-- **Supabase Hosting** - Интегрирано с backend-а
-
-### Build команди
-
-```bash
-npm run build    # Създава production build
-npm run preview  # Преглед на build-а локално
-```
-
-## 🔧 Разработка
-
-### Структура на проекта
-
-```
-src/
-├── components/          # React компоненти
-├── contexts/           # React contexts (Auth)
-├── hooks/              # Custom hooks
-├── lib/                # Utilities (Supabase client)
-├── scripts/            # Seed скриптове
-└── styles/             # CSS файлове
-
-supabase/
-├── functions/          # Edge functions
-└── migrations/         # Database migrations
-```
-
 ### Полезни команди
 
 ```bash
@@ -283,13 +234,6 @@ npm run seed           # Създаване на тестови потребит
 - Проверете ролята на потребителя в profiles таблицата
 - Само Owner има достъп до админ функции
 
-## 📞 Поддръжка
-
-За въпроси и проблеми:
-
-1. Проверете конзолата за грешки
-2. Проверете Supabase logs
-3. Проверете activity logs за проследяване на действията
 
 ## 📝 Лиценз
 
